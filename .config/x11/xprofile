@@ -14,6 +14,14 @@ fi
 
 export QT_QPA_PLATFORMTHEME=kde
 
+# Start UDisks device discovery before Dolphin needs its first device list.
+# Run in the background so login does not wait for storage probing.
+if command -v dbus-send >/dev/null 2>&1; then
+	dbus-send --system --type=method_call --print-reply --reply-timeout=60000 \
+		--dest=org.freedesktop.UDisks2 /org/freedesktop/UDisks2 \
+		org.freedesktop.DBus.ObjectManager.GetManagedObjects >/dev/null 2>&1 &
+fi
+
 xprofile_start_once() {
 	process_name=$1
 	shift
