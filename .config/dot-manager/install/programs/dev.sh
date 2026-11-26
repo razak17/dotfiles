@@ -7,8 +7,12 @@ install_dev_essentials() {
 
   __install_package_arch github-cli
 
-  __install_package_aur cloc mongodb-compass-bin slack-desktop bruno-bin \
-    dbeaver visual-studio-code-bin cloudflared
+  if ! __install_package_aur cloc mongodb-compass-bin slack-desktop \
+    dbeaver visual-studio-code-bin cloudflared; then
+    # bruno-bin
+    log "error" "Failed to install one or more AUR dev essentials."
+    return 1
+  fi
 
   log "success" "Dev essentials installed."
 }

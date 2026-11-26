@@ -73,9 +73,9 @@ install_aur_essentials() {
   print_step "Installing AUR essentials"
 
   if ! __install_package_aur fastfetch freeze ttf-times-new-roman \
-    toilet linux-wifi-hotspot ttf-joypixels ttf-ancient-fonts \
-    rmtrash localsend-bin stpv-git w3m newsraft yazi obsidian dysk \
-    lrcget-bin autorandr; then
+    toilet ttf-joypixels ttf-ancient-fonts autorandr rmtrash dysk \
+    stpv-git newsraft yazi obsidian lrcget-bin; then
+    # localsend-bin linux-wifi-hotspot w3m
     log "error" "Failed to install one or more AUR essentials."
     return 1
   fi
