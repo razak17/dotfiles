@@ -13,8 +13,8 @@ case $BLOCK_BUTTON in
 ❗: battery very low!
 - Scroll to change adjust xbacklight.
 - Middle click to sleep." ;;
-	4) brightnessctl set 2500+ ;;
-	5) brightnessctl set 2500- ;;
+	4) brightnessctl set 2%+ ;;
+	5) brightnessctl set 2%- ;;
 	6) "$TERMINAL" -e "$EDITOR" "$0" ;;
 esac
 
