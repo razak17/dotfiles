@@ -20,9 +20,19 @@ run  = "cd ~/Sync"
 desc = "Cd to ~/Sync"
 
 [[mgr.prepend_keymap]]
+on   = [ "g", "v" ]
+run  = "cd ~/Videos"
+desc = "Cd to ~/Videos"
+
+[[mgr.prepend_keymap]]
 on   = [ "g", "w" ]
 run  = "cd ~/personal/workspace"
 desc = "Cd to ~/personal/workspace"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "." ]
+run  = "cd ~/.dots"
+desc = "Cd to ~/.dots"
 
 # Plugin keymaps
 [[mgr.prepend_keymap]]
