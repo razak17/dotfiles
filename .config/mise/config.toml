@@ -2,7 +2,6 @@
 aws-cli = { version = "latest", symlink_bins = "true" }
 bun = "latest"
 deno = "latest"
-duckdb = "latest"
 go = "1.26"
 lua = "5.1"
 node = "lts"

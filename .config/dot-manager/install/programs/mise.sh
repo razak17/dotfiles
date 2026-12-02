@@ -190,7 +190,6 @@ install_uv() {
 install_cli_tools() {
   local tools=(
     aws-cli@latest
-    duckdb@latest
     npm:skills@latest
     stripe@latest
     opencode@latest
