@@ -8,7 +8,7 @@ source "$DOT_MANAGER_DIR/helper.sh"
 
 install_binary() {
   if ! __is_program_installed "curl"; then
-    log "error" "curl is required to download AWS CLI."
+    log "error" "curl is required to download opencode."
     return
   fi
 

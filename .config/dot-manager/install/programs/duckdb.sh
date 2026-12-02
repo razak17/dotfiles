@@ -2,40 +2,57 @@
 
 source "$DOT_MANAGER_DIR/helper.sh"
 
-# Retired: DuckDB is now managed by install/programs/mise.sh. The legacy
-# implementation below is retained for reference, but this script no longer
-# invokes it.
-
-install_duckdb() {
-  print_step "Installing DuckDB..."
-
-  if __is_program_installed "duckdb"; then
-    log "info" "DuckDB is already installed. Skipping installation."
+install_binary() {
+  if ! __is_program_installed "curl"; then
+    log "error" "curl is required to download duckdb."
     return
   fi
 
-  if [ -f "$HOME/.local/bin/duckdb" ]; then
-    log "info" "Removing old DuckDB symlink."
-    rm "$HOME/.local/bin/duckdb"
+  if ! curl https://install.duckdb.org | bash >>"$DOT_MANAGER_LOG" 2>&1; then
+    log "error" "Failed to install duckdb."
+    return 1
+  fi
+}
+
+install_duckdb() {
+  print_step "Installing duckdb..."
+
+  if __is_program_installed "duckdb"; then
+    log "info" "duckdb is already installed. Skipping installation."
+    return
   fi
 
-  if [ -f "$HOME/.duckdb/cli/latest/duckdb" ]; then
-    log "info" "Removing old DuckDB CLI symlink."
-    rm "$HOME/.duckdb/cli/latest/duckdb"
-  fi
+  install_binary
 
-  if ! curl https://install.duckdb.org | sh >>"$DOT_MANAGER_LOG" 2>&1; then
-    log "error" "Failed to install DuckDB."
+  log "success" "duckdb installed."
+}
+
+reinstall_duckdb() {
+  print_step "Reinstalling duckdb..."
+
+  if ! __is_program_installed "duckdb"; then
+    log "error" "duckdb is not installed. Cannot reinstall."
     return 1
   fi
 
-  if [ ! -f "$HOME/.duckdb/cli/latest/duckdb" ]; then
-    ln -s "$HOME/.local/bin/duckdb" "$HOME/.duckdb/cli/latest/duckdb"
-  fi
+  install_binary
 
-  log "success" "DuckDB installed."
+  log "success" "duckdb reinstalled."
 }
 
-print_step "DuckDB installer (retired)"
-log "error" "The DuckDB installer is retired. DuckDB is managed by mise; run 'dot program mise'."
-return 1 2>/dev/null || exit 1
+do_program_install() {
+  case "$1" in
+  install) install_duckdb "$@" ;;
+  reinstall) reinstall_duckdb "$@" ;;
+  *)
+    log "error" "Unknown action: $1"
+    return 1
+    ;;
+  esac
+}
+
+if [ $# -eq 0 ]; then
+  install_duckdb "$@"
+else
+  do_program_install "$@"
+fi
