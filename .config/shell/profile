@@ -63,6 +63,11 @@ path+=(
 "$HOME/.local/share/pnpm/bin"
 )
 
+# duckdb
+path+=(
+"$HOME/.duckdb/cli/latest"
+)
+
 # prioritize ~/.local/bin
 path=("$HOME/.local/bin" $path)
 
