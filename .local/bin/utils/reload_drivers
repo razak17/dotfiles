@@ -9,4 +9,4 @@ as-root udevadm trigger
 xset r rate 150 50
 
 # Set mouse acceleration
-itouch
+st-touch
