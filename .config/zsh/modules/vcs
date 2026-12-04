@@ -78,22 +78,15 @@ function +vi-git-stash() {
   fi
 }
 
-# git: Show +N/-N when your local branch is ahead-of or behind remote HEAD.
+# git: Show ahead/behind counts for the current branch's upstream.
 # Make sure you have added misc to your 'formats':  %m
 # source: https://github.com/zsh-users/zsh/blob/545c42cdac25b73134a9577e3c0efa36d76b4091/Misc/vcs_info-examples#L180
 function +vi-git-compare() {
-  local ahead behind
+  local counts ahead behind
   local -a gitstatus
 
-  # Exit early in case the worktree is on a detached HEAD
-  git rev-parse ${hook_com[branch]}@{upstream} >/dev/null 2>&1 || return 0
-
-  local -a ahead_and_behind=(
-      $(git rev-list --left-right --count HEAD...${hook_com[branch]}@{upstream} 2>/dev/null)
-  )
-
-  ahead=${ahead_and_behind[1]}
-  behind=${ahead_and_behind[2]}
+  counts=$(git rev-list --left-right --count 'HEAD...@{upstream}' -- 2>/dev/null) || return 0
+  IFS=$'\t' read -r ahead behind <<< "$counts"
 
   local ahead_symbol="%{$fg[red]%}⇡%{$reset_color%}${ahead}"
   local behind_symbol="%{$fg[cyan]%}⇣%{$reset_color%}${behind}"
