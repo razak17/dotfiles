@@ -361,5 +361,3 @@ safe_cd notes "$HOME/notes"
 safe_cd ob "$HOME/Sync/Notes/obsidian"
 safe_cd docs "$HOME/docs"
 safe_cd dots "$HOME/.dots"
-
-# hash -d docs="$HOME/docs"
