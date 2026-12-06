@@ -42,6 +42,7 @@ fallback = [
 [open]
 rules = [
 	{ url = "*.[sS][rR][tT]", use = "edit" },
+	{ url = "*.[vV][tT][tT]", use = "edit" },
 	{ url = "*.[mM][dD]", use = "edit" },
 	{ mime = "folder/*", use = "terminal" },
 	{ mime = "text/*", use = "edit" },
