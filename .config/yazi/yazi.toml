@@ -88,6 +88,8 @@ prepend_previewers = [
 ]
 
 prepend_preloaders = [
+  { url = "*.{vtt,srt}", run = "noop" },
+  { mime = "video/*", run = "noop" },
   { url = "*.csv", run = "duckdb", multi = false },
   { url = "*.tsv", run = "duckdb", multi = false },
   { url = "*.json", run = "duckdb", multi = false },
