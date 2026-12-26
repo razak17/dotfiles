@@ -1,139 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "frontend-design": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
-      "skillPath": "skills/frontend-design/SKILL.md",
-      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
-      "pluginName": "example-skills",
-      "installedAt": "2026-03-06T13:47:34.472Z",
-      "updatedAt": "2026-12-02T01:23:54.709Z"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "commit": "fc6eae17db2384afda7acc2591e45c6cac469b42",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-03-06T13:47:38.591Z",
-      "updatedAt": "2026-12-02T01:25:10.732Z"
-    },
-    "brainstorming": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "skillPath": "skills/brainstorming/SKILL.md",
-      "skillFolderHash": "ebd5b1afb600976b12a4c07fedd9c408c1e82f97",
-      "installedAt": "2026-03-06T13:49:04.128Z",
-      "updatedAt": "2026-12-02T01:25:07.270Z"
-    },
-    "writing-skills": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "skillPath": "skills/writing-skills/SKILL.md",
-      "skillFolderHash": "660ede63b84ce5d07ef28cccc2973165e2ca06e2",
-      "installedAt": "2026-03-06T13:49:45.896Z",
-      "updatedAt": "2026-12-02T01:25:07.275Z"
-    },
-    "python-performance-optimization": {
-      "source": "wshobson/agents",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/wshobson/agents.git",
-      "commit": "c96b5f6552dba32e4492307493ee613581430715",
-      "skillPath": "plugins/python-development/skills/python-performance-optimization/SKILL.md",
-      "skillFolderHash": "e1a8f5cc94595ef2ff185c69e6e3d39f5a01f966",
-      "installedAt": "2026-03-06T13:54:03.829Z",
-      "updatedAt": "2026-12-02T01:25:18.844Z"
-    },
-    "python-testing-patterns": {
-      "source": "wshobson/agents",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/wshobson/agents.git",
-      "commit": "c96b5f6552dba32e4492307493ee613581430715",
-      "skillPath": "plugins/python-development/skills/python-testing-patterns/SKILL.md",
-      "skillFolderHash": "9bfe15c2253de7c8b6f95ed20bf02d116d8ddcd6",
-      "installedAt": "2026-03-06T13:54:35.472Z",
-      "updatedAt": "2026-12-02T01:25:18.847Z"
-    },
-    "refactor": {
-      "source": "github/awesome-copilot",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/github/awesome-copilot.git",
-      "commit": "ab22384e2abd452b019d39d050abeb8ce1670cfd",
-      "skillPath": "skills/refactor/SKILL.md",
-      "skillFolderHash": "01cfb6a412faf9d680880cc3f631c419121a9916",
-      "installedAt": "2026-04-16T11:00:29.554Z",
-      "updatedAt": "2026-12-02T01:25:03.994Z"
-    },
-    "unslop": {
-      "source": "cursor/plugins",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/cursor/plugins.git",
-      "commit": "398a4386fc824cb5e5aa538b156fccc93c73857a",
-      "skillPath": "harness/pstack/claude-code/skills/unslop/SKILL.md",
-      "skillFolderHash": "3319d5baa095167501a128703a008446dd099d0c",
-      "installedAt": "2026-08-20T16:53:48.859Z",
-      "updatedAt": "2026-12-02T01:24:11.434Z"
-    },
-    "minimalist-ui": {
-      "source": "Leonxlnx/taste-skill-classics",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Leonxlnx/taste-skill-classics.git",
-      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
-      "skillPath": "skills/minimalist-skill/SKILL.md",
-      "skillFolderHash": "2e92dab6e17ddd1f4aa8895f9a5aab815fac3fbe",
-      "installedAt": "2026-09-06T18:37:01.720Z",
-      "updatedAt": "2026-12-02T01:23:31.953Z"
-    },
-    "expo-native-ui": {
-      "source": "expo/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/expo/skills.git",
-      "commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
-      "skillPath": "plugins/expo/skills/expo-native-ui/SKILL.md",
-      "skillFolderHash": "1d36180dbe2d0cec1a5ba420831205429b4727de",
-      "installedAt": "2026-09-06T18:39:28.603Z",
-      "updatedAt": "2026-12-02T01:24:21.408Z"
-    },
-    "writing-plans": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "skillPath": "skills/writing-plans/SKILL.md",
-      "skillFolderHash": "cc97fa00eb2ccd4f283e34eb2ba06a48e1e679f7",
-      "installedAt": "2026-10-04T19:22:50.925Z",
-      "updatedAt": "2026-12-02T01:25:07.273Z"
-    },
-    "modern-web-guidance": {
-      "source": "GoogleChrome/modern-web-guidance",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
-      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
-      "skillPath": "skills/modern-web-guidance/SKILL.md",
-      "skillFolderHash": "c26284739d4cb94083277681a82e6a8dd8436ed6",
-      "installedAt": "2026-11-17T20:15:17.440Z",
-      "updatedAt": "2026-12-02T01:23:29.446Z"
-    },
-    "design-taste-frontend": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
-      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
-      "skillPath": "skills/taste-skill/SKILL.md",
-      "skillFolderHash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
-      "pluginName": "taste-skill",
-      "installedAt": "2026-11-20T02:16:27.838Z",
-      "updatedAt": "2026-12-02T01:23:49.541Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -152,5 +17,140 @@
     "pi",
     "warp",
     "zed"
-  ]
+  ],
+  "skills": {
+    "brainstorming": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "installedAt": "2026-03-06T13:49:04.128Z",
+      "skillFolderHash": "c28d843a67bc069f33eb256f9b2b52029e7feea8",
+      "skillPath": "skills/brainstorming/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-12-19T05:35:29.991Z"
+    },
+    "design-taste-frontend": {
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "installedAt": "2026-11-20T02:16:27.838Z",
+      "pluginName": "taste-skill",
+      "skillFolderHash": "de5b177299737cfe1239e655fc0f38251b01bd3e",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
+      "updatedAt": "2026-12-19T05:34:33.247Z"
+    },
+    "expo-native-ui": {
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "installedAt": "2026-09-06T18:39:28.603Z",
+      "skillFolderHash": "1d36180dbe2d0cec1a5ba420831205429b4727de",
+      "skillPath": "plugins/expo/skills/expo-native-ui/SKILL.md",
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "updatedAt": "2026-12-19T05:34:52.730Z"
+    },
+    "find-skills": {
+      "commit": "97dc068369c333513f644050f39315cb745d73d4",
+      "installedAt": "2026-03-06T13:47:38.591Z",
+      "skillFolderHash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-12-19T05:35:33.028Z"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "installedAt": "2026-03-06T13:47:34.472Z",
+      "pluginName": "example-skills",
+      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-12-19T05:34:36.763Z"
+    },
+    "minimalist-ui": {
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "installedAt": "2026-09-06T18:37:01.720Z",
+      "skillFolderHash": "2e92dab6e17ddd1f4aa8895f9a5aab815fac3fbe",
+      "skillPath": "skills/minimalist-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill-classics",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill-classics.git",
+      "updatedAt": "2026-12-19T05:34:04.538Z"
+    },
+    "modern-web-guidance": {
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "installedAt": "2026-11-17T20:15:17.440Z",
+      "skillFolderHash": "2b24eced9111ad682a74731e01e22ea9f4d939d7",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
+      "updatedAt": "2026-12-19T05:34:01.861Z"
+    },
+    "python-performance-optimization": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "installedAt": "2026-03-06T13:54:03.829Z",
+      "skillFolderHash": "e1a8f5cc94595ef2ff185c69e6e3d39f5a01f966",
+      "skillPath": "plugins/python-development/skills/python-performance-optimization/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "updatedAt": "2026-12-19T05:35:37.108Z"
+    },
+    "python-testing-patterns": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "installedAt": "2026-03-06T13:54:35.472Z",
+      "skillFolderHash": "9bfe15c2253de7c8b6f95ed20bf02d116d8ddcd6",
+      "skillPath": "plugins/python-development/skills/python-testing-patterns/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "updatedAt": "2026-12-19T05:35:37.108Z"
+    },
+    "refactor": {
+      "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+      "installedAt": "2026-04-16T11:00:29.554Z",
+      "skillFolderHash": "01cfb6a412faf9d680880cc3f631c419121a9916",
+      "skillPath": "skills/refactor/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-12-19T05:35:26.852Z"
+    },
+    "unslop": {
+      "commit": "37a77f767cd0a409a746e00bff005f6a9166d218",
+      "installedAt": "2026-08-20T16:53:48.859Z",
+      "skillFolderHash": "3319d5baa095167501a128703a008446dd099d0c",
+      "skillPath": "harness/pstack/claude-code/skills/unslop/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-12-19T05:34:43.185Z"
+    },
+    "writing-plans": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "installedAt": "2026-10-04T19:22:50.925Z",
+      "skillFolderHash": "b4f9294a1913af5a817e8915022a88033b40bc1c",
+      "skillPath": "skills/writing-plans/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-12-19T05:35:29.991Z"
+    },
+    "writing-skills": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "installedAt": "2026-03-06T13:49:45.896Z",
+      "skillFolderHash": "eda2a4705143c5deaf6eb2f705bd474e2a6d7640",
+      "skillPath": "skills/writing-skills/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-12-19T05:35:29.991Z"
+    }
+  },
+  "version": 3
 }
